@@ -5,6 +5,8 @@ finished plan at you.
 
 [![skills.sh](https://skills.sh/b/mohamedrashad102/collaborative-planning)](https://skills.sh/mohamedrashad102/collaborative-planning)
 
+![Four panels: a customer orders a sandwich, the chef assumes the missing details, a real conversation asks one question at a time, and the finished sandwich matches what was asked](assets/collaborative-planning-explainer.png)
+
 ## The one rule
 
 **Discuss → agree → document → next section.**
